@@ -14,3 +14,4 @@ Linux File System
 it is defined by the FHS.
 The Filesystem Hierarchy Standard (FHS) is a reference describing the conventions used for the layout of a UNIX system.In the FHS, all files and directories appear under the root directory /, even if they are stored on different physical or virtual devices.
 so many directories like /bin,/sbin,/temp etc all there we can access through the command
+
