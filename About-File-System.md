@@ -1,4 +1,4 @@
-What is File?
+### What is File?
 A file is collection of related information that is recorded on secondary storage!
 It is an basically a sequence of bits,bytes,lines or records and the meaning of which is defined by the creator and user.
 it is stored in non-volatile storage so after reboot the information of the file should not erased.
