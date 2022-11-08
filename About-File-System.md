@@ -16,7 +16,7 @@ We design the file system in the way that the OS should recognize its type and i
 let say we have one Document file like .doc so whatever the info we stored into it that it will stored into memory in the form of 1's and 0's.
 Files are stored into the HD hard Disk.In the HD the data stored in the Sector format that each sector stored the data of that file in the logical way.
 In the memory the data is stored in the two format contiguous and non-contiguous way.
-Contiguous way data will be stored on after the other but we can start storing the data anywhere we want.
+Contiguous way data will be stored one after the other but we can start storing the data anywhere we want.
 In non-contiguous way we can stored each part of data in un-order way.
 
 Linux File System
