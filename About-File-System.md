@@ -9,7 +9,7 @@ We can perform some basic operation like read,write,delete etc
 
 ### What are the File Types??
 So file type will be decided based on the which type of the data is been stored like .exe or .com file consist of the ready-to-run machine language program n like .bat file consist of the commands that will run through the creating program.
-We design the file system in the way that the OS should recognize its type and it supports that file system so that it will be easily for OS to operate iy.
+We design the file system in the way that the OS should recognize its type and it supports that file system so that it will be easily for OS to operate.
 
 
 ### How it is work?
