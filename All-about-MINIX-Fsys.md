@@ -1,1 +1,0 @@
-MINIX File System
