@@ -5,7 +5,6 @@ How does it differentiate with other??
 Structure??
 Hands-on MINIX?
 
-***
 
 I. Why this fs is created. (intentions)
 II. what is the underneath technology is used ( languages, algo, etc.)
