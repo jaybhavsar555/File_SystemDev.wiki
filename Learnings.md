@@ -26,6 +26,24 @@ it is container runtime that runs on Various linux and Windows Server OS.
 It Creates tooling and a universal packaging approach that bundles up all the application dependencies inside a container which is then run on Docker Engine.
 Docker Engine enables containerized applications to run anywhere consistently on any infrastructure, solving “dependency hell” for developers and operations teams, and eliminating the “it works on my laptop!” problem.  
 
+commands in docker
+>docker images : it will show the pull / downloaded images which are at the public /private repos
+>docker pull [image name] : to pull the images.
+>docker run {-d/-i/-t} {--name} [container_name] [image_name]  to create container for the image
+>docker ps :to list out container
+>to run container in interactive way:
+docker exec -it [container_name] [cmd] 
+>docker stop [container_name /id] to stop the running command
+>docker logs [container_name] to check the logs of the detach mode container
+to run container in detach mode
+>docker run -d [container name] 
+
+to check detailed information about container
+>docker inspect {container_name/id}
+![image](https://user-images.githubusercontent.com/71213629/202540203-75bb7528-76b7-474c-985b-6fe0fc0400e8.png)
+
+
+
 
 
 
