@@ -1,4 +1,15 @@
 ## File System Implementation
-We can understand the file System through two way Data Structure and Acesess Methods
+Clearing the concept with help of VSFS(Very Simple File System)
+We can understand the file System in the terms of two aspects 
+* Data Structure: What types of on-disk structures are utilized by the file system to organize its data and meta-data!
+* Access Methods: How OS kernel maps the system calls for fs function open(),read(),write().
+To understood Fs in the perspective of the DS
+We now develop the overall on-disk org of the DS of the VSFS.
+for that we need to divide the Disk into Blocks
+![image](https://user-images.githubusercontent.com/71213629/203134834-62c44db6-c145-45ba-8df1-e598dba72293.png)
+so it basically 8* 8 block where each block are part into 8([0-7] address)
+to build fs we need to store user data in whicvh 56 of 64 block consist of the user data(data region) 
+to track the information of the each file we need to stored the meta data of that file 
+
 
 
