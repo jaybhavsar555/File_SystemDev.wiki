@@ -6,7 +6,9 @@ We can understand the file System in the terms of two aspects
 To understood Fs in the perspective of the DS
 We now develop the overall on-disk org of the DS of the VSFS.
 for that we need to divide the Disk into Blocks
+
 ![image](https://user-images.githubusercontent.com/71213629/203134834-62c44db6-c145-45ba-8df1-e598dba72293.png)
+
 so it basically 8* 8 block where each block are part into 8([0-7] address)
 to build fs we need to store user data in whicvh 56 of 64 block consist of the user data(data region) 
 to track the information of the each file we need to stored the meta data of that file 
