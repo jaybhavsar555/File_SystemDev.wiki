@@ -29,5 +29,26 @@ volume to the file-system tree. When files within the volume are accessed,
 the system will thus know exactly where to look for the needed on-disk
 structures.
 
+![image](https://user-images.githubusercontent.com/71213629/204037259-28842300-d291-49dd-8ce7-03d0cc185ff4.png)
+
+with the help of the formula we can read the specific i-node block!! 
+
+One of the most important decisions in the design of the inode is how
+it refers to where data blocks are.
+
+Now there is concept 
+direct pointer : Inside inode there will be direct pointer(disk address). each pointer refers to the one disk block that belongs to file.
+
+
+to support support for the bigger files file system designers intro the
+In-direct ponters:  Instead of pointing to a block that
+contains user data, it points to a block that contains more pointers, each
+of which point to user data.
+
+What is multilevel index 
+direct pointer points to the data block 
+indirect pointer it points to the pointers that contains pointers to point to the user data 
+Double indirect pointer we have to add one more inode and in these block which will point to the indirect blocks.
+
 
 
