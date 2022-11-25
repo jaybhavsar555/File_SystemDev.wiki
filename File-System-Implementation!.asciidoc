@@ -12,7 +12,15 @@ for that we need to divide the Disk into Blocks
 
 so it basically 8* 8 block where each block are part into 8([0-7] address)
 to build fs we need to store user data in which 56 of 64 block consist of the user data(data region) 
-to track the information of the each file we need to stored the meta data of that file 
+to track the information of the each file we need to stored the meta data of that file.
+
+![image](https://user-images.githubusercontent.com/71213629/203999204-fedbb8bf-e5ec-475a-8f73-4b6c28425e62.png)
+
+from the above image as we can see that 5 blocks are aligned for meta data so each inode can have 128 or 256 bytes of information of the file.
+
+So we have 64-blocks partition to store any files into the file system.
+One primary component that is still needed ,is some way to track whether inodes or data blocks are free or allocated. Such allocation structures are thus a requisite element in any file system.
+To track we use Bitmap as for data bitmap and inode bitmap. A bitmap is kind of data in the form of 1/0 to show that success/fail,on/off.
 
 
 
