@@ -20,7 +20,14 @@ from the above image as we can see that 5 blocks are aligned for meta data so ea
 
 So we have 64-blocks partition to store any files into the file system.
 One primary component that is still needed ,is some way to track whether inodes or data blocks are free or allocated. Such allocation structures are thus a requisite element in any file system.
-To track we use Bitmap as for data bitmap and inode bitmap. A bitmap is kind of data in the form of 1/0 to show that success/fail,on/off.
+To track we use Bitmap as for data bitmap and inode bitmap. A bitmap is kind of data in the form of 1/0 to show that success/fail, on/off.
+SuperBlock contains information about file system , how many nodes are allocated for inodes and data blocks and it includes a magic num of some kind to identify the file system type.
+
+Thus, when mounting a file system, the operating system will read
+the superblock first, to initialize various parameters, and then attach the
+volume to the file-system tree. When files within the volume are accessed,
+the system will thus know exactly where to look for the needed on-disk
+structures.
 
 
 
