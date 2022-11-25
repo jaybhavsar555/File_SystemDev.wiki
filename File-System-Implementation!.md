@@ -50,5 +50,13 @@ direct pointer points to the data block
 indirect pointer it points to the pointers that contains pointers to point to the user data 
 Double indirect pointer we have to add one more inode and in these block which will point to the indirect blocks.
 
+You might be wondering: why use an imbalanced tree like this? Why
+not a different approach? Well, as it turns out, many researchers have
+studied file systems and how they are used, and virtually every time they
+find certain “truths” that hold across the decades. One such finding is
+that most files are small. This imbalanced design reflects such a reality; if
+most files are indeed small, it makes sense to optimize for this case. Thus,
+with a small number of direct pointers (12 is a typical number), an inode can directly point to 48 KB of data, needing one (or more) indirect blocks
+for larger files
 
 
