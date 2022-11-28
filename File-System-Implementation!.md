@@ -41,7 +41,7 @@ direct pointer : Inside inode there will be direct pointer(disk address). each p
 
 
 to support support for the bigger files file system designers intro the
-In-direct ponters:  Instead of pointing to a block that
+In-direct pointers:  Instead of pointing to a block that
 contains user data, it points to a block that contains more pointers, each
 of which point to user data.
 
@@ -57,6 +57,19 @@ find certain “truths” that hold across the decades. One such finding is
 that most files are small. This imbalanced design reflects such a reality; if
 most files are indeed small, it makes sense to optimize for this case. Thus,
 with a small number of direct pointers (12 is a typical number), an inode can directly point to 48 KB of data, needing one (or more) indirect blocks
-for larger files
+for larger files.
+
+Access Paths
+Read()
+Suppose we have to read a file from specific directory so
+open("/foo/bar", O RDONLY)
+from the above function we can understand that /foo is directory inside its root directory "/". and /bar is inside /foo.
+so the FS will firstly read the inode of the /bar to get basic info like permission info, file size etc so FS traverse the complete path form the / (root) to do so we need the i-number which will be at the root dir then fs will read from inode number the Fs will look inside of it to find pointers to data blocks which content the content of the root directory and Fs will read through dir and the look for /foo and read inode number after getting the inode number it will look through the data block of that and read that dir and after getting entry point of the /bar and the same process will be followed and after getting into the file then open() is to read bars file inode into memory from disk.
+FS then does a final permissions check, allocates a file descriptor for this
+process in the per-process open-file table, and returns it to the user.
+then read() sys call and then first read will read the first block of the file for that fs will go to inode to find the location of the such block it may also update the inode with new access timed & then read further file content. and file descriptor will update the offset so the next read() will read second block of that file..
+
+
+Write()
 
 
