@@ -65,6 +65,48 @@ to remove container
 ![image](https://user-images.githubusercontent.com/71213629/202542161-ccde1d30-7f2e-478f-8993-7513cb8ab279.png)
 
 
+Learning- 
+> ls -lrt sys/fs
+
+![image](https://user-images.githubusercontent.com/71213629/205078947-42f41228-e715-4d36-91ec-7174ca6fc777.png)
+
+
+![image](https://user-images.githubusercontent.com/71213629/205071014-05607ce2-dab2-49b5-a60b-148b7224eebd.png)
+
+from above image we can see
+1) 1st column is for access rights for that FS & where d-indicate an Directory 
+
+
+
+2) link count -the number of hardlinks that an inode has
+
+hard Link 
+. Hard Links 
+ 
+
+* Each hard linked file is assigned the same Inode value as the original, therefore they reference the same physical file location. Hard links more flexible and remain linked even if the original or linked files are moved throughout the file system, although hard links are unable to cross different file systems.
+* ls -l command shows all the links with the link column shows number of links.
+* Links have actual file contents
+* Removing any link, just reduces the link count, but doesn’t affect other links.
+* Even if we change the filename of the original file then also the hard links properly work.
+* We cannot create a hard link for a directory to avoid recursive loops.
+* If original file is removed then the link will still show the content of the file.
+* The size of any of the hard link file is same as the original file and if we change the content in any of the hard links then size of all hard link files are updated.
+* The disadvantage of hard links is that it cannot be created for files on different file systems and it cannot be created for special files or directories.
+
+
+3)owner of the file who create a file
+4) Group who can access
+5) size in byte 
+6) month
+7) day
+8) time 
+9) So all are the Fs so contains of the Fs as in Directory form
+
+
+
+
+
 
 
 
